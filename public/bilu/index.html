@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Juntos pelo Bilu | FEAC</title>
+<meta name="description" content="O gatinho Bilu precisa de uma cirurgia de urgência. Meta: R$ 18.000 líquidos. Doe por Pix e compartilhe.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:site_name" content="FEAC">
+<meta property="og:title" content="Juntos pelo Bilu">
+<meta property="og:description" content="O gatinho Bilu precisa de uma cirurgia de urgência. Meta: R$ 18.000 líquidos. Doe por Pix e compartilhe.">
+<meta property="og:url" content="https://vaquinha.fundacaoassistencial.org/bilu/">
+<meta property="og:image" content="https://vaquinha.fundacaoassistencial.org/img/bilu-og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Juntos pelo Bilu: cirurgia de urgência, meta de R$ 18.000">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0F3D17">
+<meta name="color-scheme" content="only light">
+<link rel="icon" href="/img/logo-feac.jpg">
+<link rel="stylesheet" href="/css/bilu.css">
+<script src="/js/bilu.js" defer></script>
+</head>
+<body>
+<header class="topo">
+  <a class="marca" href="https://fundacaoassistencial.org/" target="_blank" rel="noopener noreferrer" title="Abrir o site da FEAC em nova guia">
+    <img src="/img/logo-feac.jpg" alt="FEAC" width="44" height="44">
+    <span>Fundação Educacional e Assistencial de Chapecó</span>
+  </a>
+</header>
+
+<main>
+  <section class="capa">
+    <img class="arte" src="/img/bilu-arte.jpg" alt="Arte da campanha Juntos pelo Bilu: cirurgia de urgência, meta de R$ 18.000, projeto de lar temporário da FEAC" width="1080" height="1350" fetchpriority="high">
+    <div class="painel">
+      <p class="selo">Cirurgia de urgência</p>
+      <h1>Juntos pelo Bilu</h1>
+      <p class="sub">Projeto de lar temporário da FEAC · Chapecó, SC</p>
+
+      <div class="barra" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-label="Porcentagem da meta atingida">
+        <div class="barra-cheia" id="barra-cheia"></div>
+      </div>
+      <p class="arrecadado"><strong id="valor-arrecadado">…</strong> <span id="meta-texto">arrecadados de R$ 18.000,00</span></p>
+      <ul class="numeros">
+        <li><strong id="porcentagem">…</strong><span>da meta</span></li>
+        <li><strong id="faltam">…</strong><span>faltam</span></li>
+        <li><strong id="apoiadores">…</strong><span>apoiadores</span></li>
+      </ul>
+      <p class="aviso-barra" id="estado-barra">Carregando a arrecadação…</p>
+
+      <fieldset class="valores">
+        <legend>Escolha o valor da sua contribuição</legend>
+        <div class="botoes-valor" id="botoes-valor">
+          <button type="button" class="valor" data-rotulo="15" aria-pressed="false">R$ 15</button>
+          <button type="button" class="valor" data-rotulo="50" aria-pressed="false">R$ 50</button>
+          <button type="button" class="valor" data-rotulo="100" aria-pressed="false">R$ 100</button>
+          <button type="button" class="valor" data-rotulo="livre" aria-pressed="false">Outro valor</button>
+        </div>
+      </fieldset>
+      <button type="button" class="contribuir" id="contribuir">Contribuir</button>
+      <p class="aviso-valor" id="aviso-valor" role="status" aria-live="polite"></p>
+
+      <div class="compartilhar">
+        <p>Compartilhe com quem pode ajudar:</p>
+        <div class="botoes-compartilhar">
+          <a class="comp whatsapp" id="comp-whatsapp" href="#" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+          <a class="comp facebook" id="comp-facebook" href="#" target="_blank" rel="noopener noreferrer">Facebook</a>
+          <button type="button" class="comp copiar" id="comp-copiar">Copiar link</button>
+          <button type="button" class="comp nativo" id="comp-nativo" hidden>Compartilhar</button>
+        </div>
+        <p class="copiado" id="comp-aviso" role="status" aria-live="polite"></p>
+      </div>
+    </div>
+  </section>
+
+  <nav class="abas" aria-label="Seções da campanha">
+    <a href="#historia">História</a>
+    <a href="#despesas">Despesas</a>
+    <a href="#atualizacoes">Atualizações</a>
+    <a href="#quem-ajudou">Quem ajudou</a>
+  </nav>
+
+  <section id="historia" class="bloco">
+    <h2>A história do Bilu</h2>
+    <p>Bilu nasceu na Fundação, em 30 de novembro, filho de uma gatinha acolhida pelo projeto de lar temporário da FEAC. Hoje, com dois anos e um mês de vida, continua aguardando adoção. Desde que nasceu, a Fundação busca uma família para ele, mas, por ter hidrocefalia, Bilu ainda não encontrou um lar definitivo.</p>
+    <p>Atualmente, está perdendo progressivamente os movimentos e necessita de uma cirurgia de urgência. A meta é arrecadar R$ 18.000 líquidos para custear a cirurgia e todas as despesas relacionadas ao procedimento e à recuperação.</p>
+    <div class="reservado">
+      <p><strong>Fotos e vídeo do Bilu</strong></p>
+      <p>Serão publicados aqui em breve.</p>
+    </div>
+  </section>
+
+  <section id="despesas" class="bloco">
+    <h2>Estimativa de despesas</h2>
+    <table class="despesas">
+      <tbody>
+        <tr><td>Cirurgia e válvula de drenagem</td><td>R$ 11.000</td></tr>
+        <tr><td>Consultas veterinárias</td><td>R$ 300</td></tr>
+        <tr><td>Exames pré-operatórios</td><td>R$ 800</td></tr>
+        <tr><td>Ressonância magnética</td><td>R$ 1.900</td></tr>
+        <tr><td>Taxas hospitalares, anestesia e materiais adicionais</td><td>R$ 1.500</td></tr>
+        <tr><td>Internação pós-operatória</td><td>R$ 1.800</td></tr>
+        <tr><td>Medicamentos e acompanhamento pós-operatório</td><td>R$ 700</td></tr>
+      </tbody>
+      <tfoot>
+        <tr><td>Total estimado</td><td>R$ 18.000</td></tr>
+      </tfoot>
+    </table>
+    <p class="nota">Os valores serão confirmados mediante orçamento veterinário definitivo.</p>
+    <div class="reservado">
+      <p><strong>Orçamento veterinário</strong></p>
+      <p>Será publicado aqui assim que estiver disponível.</p>
+    </div>
+  </section>
+
+  <section id="atualizacoes" class="bloco">
+    <h2>Atualizações e prestação de contas</h2>
+    <p class="vazio">Ainda não há atualizações publicadas. A FEAC vai publicar aqui as notícias do Bilu, os comprovantes e a prestação de contas do uso dos recursos.</p>
+  </section>
+
+  <section id="quem-ajudou" class="bloco">
+    <h2>Quem ajudou</h2>
+    <p class="nota">A barra mostra o valor líquido que chega à FEAC, já descontada a tarifa do meio de pagamento. A lista mostra o valor de cada doação.</p>
+    <ol class="lista-doacoes" id="lista-doacoes"></ol>
+    <p class="vazio" id="lista-vazia">As doações confirmadas aparecem aqui.</p>
+  </section>
+</main>
+
+<footer class="rodape">
+  <p>Campanha organizada pela FEAC, Fundação Educacional e Assistencial de Chapecó. As doações são recebidas pela conta da FEAC por Pix.</p>
+  <p><a href="https://fundacaoassistencial.org/" target="_blank" rel="noopener noreferrer">Conheça a FEAC</a></p>
+</footer>
+
+<dialog id="janela-doacao" aria-labelledby="janela-titulo">
+  <div class="janela">
+    <button type="button" class="fechar" id="fechar-janela" aria-label="Fechar">×</button>
+    <h2 id="janela-titulo">Sua contribuição para o Bilu</h2>
+
+    <div id="passo-escolha">
+      <p class="valor-escolhido" id="valor-escolhido"></p>
+      <div class="opcao">
+        <h3>Doação anônima</h3>
+        <p>Sem cadastro. Seu nome não aparece no site. Como em qualquer Pix, a FEAC recebe os dados de quem paga junto com o pagamento.</p>
+        <button type="button" class="gerar" id="gerar-qr">Gerar QR Code Pix</button>
+      </div>
+    </div>
+
+    <div id="passo-pix" hidden>
+      <p class="valor-escolhido" id="valor-pix"></p>
+      <ol class="passos">
+        <li>Toque em <strong>Copiar código Pix</strong>.</li>
+        <li>Abra o app do seu banco e entre em <strong>Pix</strong>, depois em <strong>Pix Copia e Cola</strong>.</li>
+        <li>Cole o código e confirme o pagamento.</li>
+      </ol>
+      <p class="instrucao" id="instrucao-livre" hidden>Este código não tem valor definido: no app do banco, digite o valor que você quer doar.</p>
+      <button type="button" class="gerar" id="copiar-pix">Copiar código Pix</button>
+      <p class="copiado" id="pix-aviso" role="status" aria-live="polite"></p>
+      <label class="rotulo-copia" for="copia-cola">Código Pix copia e cola</label>
+      <textarea id="copia-cola" readonly rows="3"></textarea>
+      <p class="dica">Prefere o QR Code? No computador, leia o código abaixo com o app do banco no celular. No celular, tire um print e, no app do banco, escolha ler o QR Code a partir de uma imagem.</p>
+      <img class="qr" id="qr-imagem" alt="QR Code Pix da doação" width="240" height="240">
+      <p class="nota">Depois do pagamento, a barra da campanha atualiza em alguns minutos. Obrigado por ajudar o Bilu!</p>
+    </div>
+
+    <p class="erro" id="pix-indisponivel" role="alert" hidden>O Pix desta campanha está sendo preparado. Tente novamente em alguns minutos.</p>
+  </div>
+</dialog>
+</body>
+</html>

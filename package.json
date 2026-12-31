@@ -1,0 +1,7 @@
+{
+  "name": "vaquinha-feac",
+  "private": true,
+  "type": "module",
+  "engines": { "node": "22.x" },
+  "scripts": { "test": "node --test testes/asaas.test.mjs testes/rotas.test.mjs" }
+}
