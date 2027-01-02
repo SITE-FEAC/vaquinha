@@ -103,6 +103,12 @@ h1 { margin: 0; font-size: 30px; line-height: 1.15; color: var(--verde-escuro); 
 .despesas tfoot td { font-weight: 800; color: var(--verde-escuro); border-bottom: 0; }
 .nota { font-size: 13px; color: var(--texto-2); }
 .vazio { color: var(--texto-2); }
+.atualizacao h3 { margin: 0; font-size: 17px; color: var(--verde-escuro); }
+.atualizacao .nota { margin-top: 2px; }
+.docs { list-style: none; padding: 0; margin: 12px 0 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(140px, 1fr)); gap: 12px; }
+.docs a { display: block; border: 1px solid var(--borda-controle); border-radius: 10px; overflow: hidden; text-decoration: none; color: var(--texto); background: var(--branco); }
+.docs a:hover span { text-decoration: underline; }
+.docs span { display: block; padding: 8px; font-size: 14px; font-weight: 600; }
 .lista-doacoes { list-style: none; padding: 0; margin: 10px 0 0; }
 .lista-doacoes li { display: flex; justify-content: space-between; gap: 10px; padding: 10px 0; border-bottom: 1px solid var(--borda); }
 .lista-doacoes .quem { font-weight: 600; }
